@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 - 2026-12-20
+
+- Updated the support file download URLs, `ProjectUri`, `LicenseUri`, and `CompanyName` to the `415-Group` GitHub organization
+
 ## 1.0.0 - 2026-03-19
 
 - Added the first module-based PassGen implementation under `module/PassGen2`
