@@ -9,7 +9,7 @@ function Get-PassGenQuoteList {
         $path = $null
 
         try {
-            $path = Save-PassGenRemoteFile -Uri 'https://github.com/415Group-Ray/Packages/raw/main/MontyPythonQuotes.txt' -FileName 'MontyPythonQuotes.txt' -Force:$Refresh.IsPresent
+            $path = Save-PassGenRemoteFile -Uri 'https://github.com/415-Group/Packages/raw/main/MontyPythonQuotes.txt' -FileName 'MontyPythonQuotes.txt' -Force:$Refresh.IsPresent
         } catch {
             $fallbackPath = Join-Path -Path $script:ModuleRoot -ChildPath 'Data\MontyPythonQuotes.txt'
             if (-not (Test-Path -LiteralPath $fallbackPath)) {

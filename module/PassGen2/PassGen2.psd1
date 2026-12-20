@@ -24,8 +24,8 @@
     PrivateData          = @{
         PSData = @{
             Tags         = @('password', 'security', 'generator', 'passphrase', 'powershell')
-            ProjectUri   = 'https://github.com/415Group-Ray/PassGen'
-            LicenseUri   = 'https://github.com/415Group-Ray/PassGen/blob/main/module/PassGen2/LICENSE'
+            ProjectUri   = 'https://github.com/415-Group/PassGen'
+            LicenseUri   = 'https://github.com/415-Group/PassGen/blob/main/module/PassGen2/LICENSE'
             ReleaseNotes = 'Initial v1.0.0 module-based rewrite of the original PassGen script, published as PassGen2.'
         }
     }
