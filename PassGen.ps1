@@ -139,7 +139,7 @@ function Set-ClipboardWithRetry {
 }
 
 # Download the word list
-Download -Name WordList -URL https://github.com/415Group-Ray/Packages/raw/main/WordList.txt -Quiet -ForceIfOlderThanDays 7
+Download -Name WordList -URL https://github.com/415-Group/Packages/raw/main/WordList.txt -Quiet -ForceIfOlderThanDays 7
                              
 $WordList = Get-Content $WordListOutput
 
@@ -357,7 +357,7 @@ function pge {
 }
 
 # Monty Python Quote password
-Download -Name MontyPythonQuotes -URL https://github.com/415Group-Ray/Packages/raw/main/MontyPythonQuotes.txt -Quiet -ForceIfOlderThanDays 7
+Download -Name MontyPythonQuotes -URL https://github.com/415-Group/Packages/raw/main/MontyPythonQuotes.txt -Quiet -ForceIfOlderThanDays 7
 
 function pgmp {
     $Password = Get-Content $MontyPythonQuotesOutput | Get-Random
