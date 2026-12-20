@@ -26,7 +26,7 @@
             Tags         = @('password', 'security', 'generator', 'passphrase', 'powershell')
             ProjectUri   = 'https://github.com/415-Group/PassGen'
             LicenseUri   = 'https://github.com/415-Group/PassGen/blob/main/module/PassGen2/LICENSE'
-            ReleaseNotes = 'Initial v1.0.0 module-based rewrite of the original PassGen script, published as PassGen2.'
+            ReleaseNotes = '1.0.2: Updated the support file download URLs, ProjectUri, LicenseUri, and CompanyName to the 415-Group GitHub organization. Full history: https://github.com/415-Group/PassGen/blob/main/module/PassGen2/CHANGELOG.md'
         }
     }
 }
